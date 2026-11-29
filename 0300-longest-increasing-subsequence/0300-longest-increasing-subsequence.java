@@ -1,18 +1,32 @@
 class Solution {
     public int lengthOfLIS(int[] arr) {
         int n = arr.length;
-        int[][] dp = new int[n+1][n+1];
-        for(int index= n-1; index >=0;index--){
-            for( int  prev = n-1; prev>=-1; prev--){
-                int pick= 0;
-                if(prev==-1 || arr[index]> arr[prev]){
-                    pick= 1+ dp[index+1][index+1];
-                }
-                int notPick = dp[index+1][prev+1];
-                dp[index][prev+1] = Math.max(pick,notPick);
+        int[] dp = new int[n];
+        int best =0;
+        for(int i = 0 ; i < n ; i++){
+            dp[i]=1;
+
+            for(int j= 0; j<i; j++){
+                if(arr[i]>arr[j])    dp[i]=Math.max(dp[i],dp[j]+1);
             }
+            best = Math.max(best, dp[i]);
         }
-        return dp[0][0];
+        return best;
+
+
+
+        // int[][] dp = new int[n+1][n+1];
+        // for(int index= n-1; index >=0;index--){
+        //     for( int  prev = n-1; prev>=-1; prev--){
+        //         int pick= 0;
+        //         if(prev==-1 || arr[index]> arr[prev]){
+        //             pick= 1+ dp[index+1][index+1];
+        //         }
+        //         int notPick = dp[index+1][prev+1];
+        //         dp[index][prev+1] = Math.max(pick,notPick);
+        //     }
+        // }
+        // return dp[0][0];
     
     }
 
