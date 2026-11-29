@@ -1,13 +1,19 @@
 class Solution {
     public int lengthOfLIS(int[] arr) {
         int n = arr.length;
-        int[][] dp = new int[n][n+1];
-        for(int[] r : dp){
-            Arrays.fill(r, -1);
-            
+        int[][] dp = new int[n+1][n+1];
+        for(int index= n-1; index >=0;index--){
+            for( int  prev = n-1; prev>=-1; prev--){
+                int pick= 0;
+                if(prev==-1 || arr[index]> arr[prev]){
+                    pick= 1+ dp[index+1][index+1];
+                }
+                int notPick = dp[index+1][prev+1];
+                dp[index][prev+1] = Math.max(pick,notPick);
+            }
         }
-
-        return printSubseq(0,-1, arr,dp);
+        return dp[0][0];
+    
     }
 
     public static int printSubseq(int n, int prev, int[] arr,int[][] dp) {
