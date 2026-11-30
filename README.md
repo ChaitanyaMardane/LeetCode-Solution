@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0786-k-th-smallest-prime-fraction](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0908-smallest-range-i](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/0908-smallest-range-i) |
 | [0931-minimum-falling-path-sum](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/0931-minimum-falling-path-sum) |
+| [1048-longest-string-chain](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1048-longest-string-chain) |
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1293-shortest-path-in-a-grid-with-obstacles-elimination) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0746-min-cost-climbing-stairs](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/0746-min-cost-climbing-stairs) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0931-minimum-falling-path-sum](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/0931-minimum-falling-path-sum) |
+| [1048-longest-string-chain](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1048-longest-string-chain) |
 | [1092-shortest-common-supersequence](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
@@ -100,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/0392-is-subsequence) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0876-middle-of-the-linked-list](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/0876-middle-of-the-linked-list) |
+| [1048-longest-string-chain](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1048-longest-string-chain) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## Binary Search
 |  |
@@ -127,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/0349-intersection-of-two-arrays) |
 | [0705-design-hashset](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/0706-design-hashmap) |
+| [1048-longest-string-chain](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1048-longest-string-chain) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/3591-check-if-any-element-has-prime-frequency) |
@@ -141,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/0349-intersection-of-two-arrays) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/0786-k-th-smallest-prime-fraction) |
+| [1048-longest-string-chain](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1048-longest-string-chain) |
 ## Sliding Window
 |  |
 | ------- |
@@ -279,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0516-longest-palindromic-subsequence](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/0583-delete-operation-for-two-strings) |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
+| [1048-longest-string-chain](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1048-longest-string-chain) |
 | [1092-shortest-common-supersequence](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
