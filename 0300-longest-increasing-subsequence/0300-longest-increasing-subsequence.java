@@ -1,18 +1,30 @@
 class Solution {
     public int lengthOfLIS(int[] arr) {
         int n = arr.length;
-        int[] dp = new int[n];
-        int best =0;
-        for(int i = 0 ; i < n ; i++){
-            dp[i]=1;
-            int curr = arr[i];
-            for(int j= 0; j<i; j++){
-                if(curr>arr[j])    dp[i]=Math.max(dp[i],dp[j]+1);
-            }
-            best = Math.max(best, dp[i]);
-        }
-        return best;
+        int[] tails = new int[n];
+        int size=0;
+        for(int x: arr){
+            int low = 0;
+            int high = size-1;
+            int pos = size;
+            while(low<=high){
+                int mid = low + ((high-low)/2);
 
+                if(tails[mid]>=x){
+                    pos=mid;
+                    high = mid-1;
+                }
+                else{
+                    low = mid+1;
+                }
+            }
+            tails[pos]=x;
+            if(pos==size){
+                size++;
+            }
+
+        }
+        return size;
 
 
         // int[][] dp = new int[n+1][n+1];
