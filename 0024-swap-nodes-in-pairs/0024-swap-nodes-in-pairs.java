@@ -22,9 +22,9 @@ class Solution {
                next.next=temp;
                 if( prev!=null){
                     prev.next =next;
-                    prev=temp;
+                   
                 }
-               else  prev = temp;
+               prev = temp;
                 temp = temp.next;
                 System.out.println(temp);
            
