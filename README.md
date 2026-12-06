@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0908-smallest-range-i](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/0908-smallest-range-i) |
 | [0931-minimum-falling-path-sum](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/0931-minimum-falling-path-sum) |
 | [1048-longest-string-chain](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1048-longest-string-chain) |
+| [1202-smallest-string-with-swaps](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1293-shortest-path-in-a-grid-with-obstacles-elimination) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0705-design-hashset](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/0706-design-hashmap) |
 | [1048-longest-string-chain](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1048-longest-string-chain) |
+| [1202-smallest-string-with-swaps](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/3591-check-if-any-element-has-prime-frequency) |
@@ -152,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/0349-intersection-of-two-arrays) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/0786-k-th-smallest-prime-fraction) |
 | [1048-longest-string-chain](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1048-longest-string-chain) |
+| [1202-smallest-string-with-swaps](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1202-smallest-string-with-swaps) |
 ## Sliding Window
 |  |
 | ------- |
@@ -279,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0322-coin-change](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/0322-coin-change) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1202-smallest-string-with-swaps](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1293-shortest-path-in-a-grid-with-obstacles-elimination) |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
 ## Complete Knapsack
@@ -297,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1048-longest-string-chain](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1048-longest-string-chain) |
 | [1092-shortest-common-supersequence](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1143-longest-common-subsequence) |
+| [1202-smallest-string-with-swaps](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 ## Longest Common Subsequence
 |  |
@@ -309,6 +314,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1202-smallest-string-with-swaps](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1202-smallest-string-with-swaps) |
 ## Graph Theory
 |  |
 | ------- |
@@ -340,4 +346,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
+## Union-Find
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
