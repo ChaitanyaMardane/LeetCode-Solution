@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1293-shortest-path-in-a-grid-with-obstacles-elimination) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
+| [2050-parallel-courses-iii](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/2050-parallel-courses-iii) |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1092-shortest-common-supersequence](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
+| [2050-parallel-courses-iii](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/2050-parallel-courses-iii) |
 ## Backtracking
 |  |
 | ------- |
@@ -319,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/0787-cheapest-flights-within-k-stops) |
+| [2050-parallel-courses-iii](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/2050-parallel-courses-iii) |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
 ## Shortest Path
 |  |
@@ -350,4 +353,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1202-smallest-string-with-swaps) |
+## Topological Sort
+|  |
+| ------- |
+| [2050-parallel-courses-iii](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/2050-parallel-courses-iii) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [2050-parallel-courses-iii](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/2050-parallel-courses-iii) |
 <!---LeetCode Topics End-->
