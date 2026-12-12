@@ -9,44 +9,39 @@ class Solution {
         }
         int[] indegree = new int[n + 1];
 
-        for (int[] edge : relations) {
-            int u = edge[0];
-            int v = edge[1];
+        for(int[] edge: relations){
+            int  u = edge[0];
+            int  v = edge[1];
 
             adj.get(u).add(v);
             indegree[v]++;
         }
-
-        Queue<int[]> q = new ArrayDeque<>();
-        for (int i = 1; i <=n; i++) {
-            int x = indegree[i];
-            if (x == 0) {
-                dist[i] = time[i-1];
-                q.offer(new int[] { i, dist[i] });
-            }
+        Queue<Integer> q = new ArrayDeque<>();
+        for( int i = 1; i<= n ; i++){
+                int x  = indegree[i];
+                if(x==0){
+                    dist[i]=time[i-1];
+                    q.offer(i);
+                }
         }
 
-        while (!q.isEmpty()) {
-            int[] curr = q.poll();
-            int u = curr[0];
-     
-            for (int v : adj.get(u)) {
-                 if (dist[v] < time[v-1] + dist[u]) {
-                        dist[v] = time[v-1] + dist[u];
-                    }
+        while(!q.isEmpty()){
+            int u = q.poll();
+            for( int v : adj.get(u)){
+                if(dist[v]< dist[u]+time[v-1]){
+                    dist[v]=dist[u]+time[v-1];
+                }
                 indegree[v]--;
-                if (indegree[v] == 0) {
-                   
-                    q.offer(new int[] { v, dist[v] });
+                if(indegree[v]==0){
+                    q.offer(v);
                 }
             }
         }
 
-        int ans = 0;
-        for (int x : dist) {
-            ans = Math.max(ans,x);
+        int max = 0;
+        for( int x : dist){
+            max=Math.max(max,x);
         }
-        return ans;
-
+        return max;
     }
 }
