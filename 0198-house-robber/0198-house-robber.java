@@ -1,12 +1,10 @@
 class Solution {
-    public int maxProfit( int[] nums, int[] dp, int id){
-      if(id==0)return nums[0];
-        if(id==1) return Math.max(nums[0] , nums[1]);
-        if(dp[id]!=-1){
-            return dp[id];
-        }
-        return dp[id]=Math.max(maxProfit(nums,dp,id-1), nums[id]+ maxProfit(nums,dp,id-2));
+    public int maxProfit( int[] arr, int[] dp, int n){
+    if( n == 0 ) return arr[0];
+    if(n==1) return Math.max(arr[0],arr[1]);
+    if(dp[n]!=-1)return dp[n];
 
+    return dp[n]= Math.max(arr[n]+maxProfit(arr,dp,n-2),maxProfit(arr,dp,n-1));
     }
     public int rob(int[] nums) {
         int n = nums.length;
