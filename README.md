@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2050-parallel-courses-iii](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/2050-parallel-courses-iii) |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
+| [2395-find-subarrays-with-equal-sum](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/2395-find-subarrays-with-equal-sum) |
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/3591-check-if-any-element-has-prime-frequency) |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1048-longest-string-chain](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1048-longest-string-chain) |
 | [1202-smallest-string-with-swaps](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
+| [2395-find-subarrays-with-equal-sum](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/2395-find-subarrays-with-equal-sum) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/ChaitanyaMardane/LeetCode-Solution/tree/master/3591-check-if-any-element-has-prime-frequency) |
 ## Floyd's Cycle Finding Algorithm
